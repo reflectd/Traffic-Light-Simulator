@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="./Media/TrafficLightSim.gif" height=400px>
+    <img src="./Media/TrafficLightSim.gif" height=400px alt="Simulation Demo GIF (may take time to load...)">
 </div>
 
 ## Algorithm
@@ -28,5 +28,5 @@ Here's a flow chart with the different traffic light states. Rectangles represen
     # Standard time-based switching
     python unoptimized.py
     ```
-    > [!TIP]  
-    > Change the `sim_speed_multiplier` variable on line 157 to speed up the simulation (default is 3x speed). Average wait times are based on the time passed in the simulation and not in real life.
+> [!TIP]  
+> Change the `sim_speed_multiplier` variable on line 157 to speed up the simulation (default is 3x speed). Average wait times are based on the time passed in the simulation and not in real life.

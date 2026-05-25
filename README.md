@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="./Media/TrafficLightSim.gif" height=400px alt="Simulation Demo GIF (may take time to load...)">
+    <img src="./Media/Demo.gif" height=400px alt="Simulation Demo GIF (may take time to load...)">
 </div>
 
 ## Algorithm
